@@ -8,7 +8,7 @@ class MainApp extends StatelessWidget {
   const MainApp({super.key});
 
 @override
-  Widget build(BuildContext context) {
+ Widget build(BuildContext context) {
     return MaterialApp(
       title: "Widgets de base",
       home: Scaffold(
@@ -17,8 +17,32 @@ class MainApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.blueAccent,
         ),
-        body: Center(
-          child: Text('Bienvenue dans cet atelier!'),
+        body: Container(
+          alignment: Alignment.topCenter,
+          child: Column(
+            children: [
+              SizedBox(height: 20),
+              Text(
+                'Bienvenue dans cet atelier !',
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.blueAccent,
+                ),
+              ),
+              SizedBox(height: 20),
+              Image.network(
+                "https://tse3.mm.bing.net/th/id/OIP.Snz1BSHfLRpowdlVGMtDrwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+                width: 200,
+              ),
+              SizedBox(height: 20),
+              Text(
+                'Découvrez comment construire une interface simple et élégante.',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16),
+              ),
+            ],
+          ),
         ),
       ),
     );
