@@ -8,7 +8,7 @@ class MainApp extends StatelessWidget {
   const MainApp({super.key});
 
 @override
- Widget build(BuildContext context) {
+  Widget build(BuildContext context) {
     return MaterialApp(
       title: "Widgets de base",
       home: Scaffold(
@@ -40,6 +40,38 @@ class MainApp extends StatelessWidget {
                 'Découvrez comment construire une interface simple et élégante.',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 16),
+              ),
+
+              
+              //  ÉTAPE 4 – Boutons interactifs
+              
+
+              SizedBox(height: 30),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  ElevatedButton(
+                    onPressed: () {
+                      print("Tu as cliqué sur Commencer.");
+                    },
+                    child: Text("Commencer"),
+                  ),
+                  OutlinedButton(
+                    onPressed: () {
+                      print("Tu as cliqué sur En savoir plus.");
+                    },
+                    child: Text("En savoir plus"),
+                  ),
+                ],
+              ),
+
+              SizedBox(height: 20),
+
+              TextButton(
+                onPressed: () {
+                  print("Tu as cliqué sur le TextButton.");
+                },
+                child: Text("TextButton"),
               ),
             ],
           ),
